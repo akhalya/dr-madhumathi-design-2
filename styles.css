@@ -447,3 +447,17 @@ details p { padding: 0 50px 26px 0; margin: 0; font-size: 16px; }
   .hy-table tbody th, .hy-table td { display: block; width: auto; border: 0; padding: 0 0 12px; }
   .hy-table td::before { content: attr(data-l); display: block; font-weight: 600; color: var(--ink); font-size: 14px; }
 }
+
+/* patient reviews from her Google listing */
+.reviews { background: var(--paper); }
+.rating { font: 400 1.6rem/1 var(--display); color: var(--plum); margin-right: 4px; }
+.reviews .head .tlink { display: inline-block; margin-top: 10px; }
+.rev-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+.rev { margin: 0; background: #fff; border: 1px solid var(--line); border-radius: 4px; padding: 28px 26px; display: flex; flex-direction: column; }
+.stars { color: #c08a2e; letter-spacing: 3px; font-size: 15px; margin-bottom: 14px; }
+.rev blockquote { margin: 0 0 22px; font-size: 15.5px; line-height: 1.65; color: var(--ink); flex: 1; }
+.rev figcaption { font-weight: 600; font-size: 14.5px; color: var(--ink); border-top: 1px solid var(--line); padding-top: 14px; }
+.rev figcaption span { display: block; font-weight: 400; font-size: 13px; color: var(--body); }
+.also-at .tlink { color: #fff; border-color: rgba(255,255,255,.5); display: inline-block; margin-bottom: 8px; }
+@media (max-width: 1100px) { .rev-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px) { .rev-grid { grid-template-columns: 1fr; } }
