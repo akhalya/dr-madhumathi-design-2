@@ -83,3 +83,11 @@
   }, { rootMargin: '0px 0px -8% 0px', threshold: 0.06 });
   els.forEach(function (e) { io.observe(e); });
 })();
+
+/* WhatsApp, Instagram and Maps open in a new tab, so the website stays open behind them. */
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href]');
+  if (a && /^https?:\/\/(wa\.me|api\.whatsapp\.com|(www\.)?instagram\.com|maps\.app\.goo\.gl|(www\.)?google\.[a-z.]+\/maps)/i.test(a.href)) {
+    a.target = '_blank'; a.rel = 'noopener';
+  }
+}, true);
