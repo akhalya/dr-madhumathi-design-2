@@ -404,6 +404,7 @@ details p { padding: 0 50px 26px 0; margin: 0; font-size: 16px; }
 .facts li .alt { display: block; font-size: .95rem; opacity: .75; margin-top: 2px; }
 .alt-num { margin: 14px 0 0; font-size: 15px; color: #d8cbd5; }
 .alt-num a { color: #fff; }
+.alt-num + .alt-num { margin-top: 6px; }
 
 /* doctor's content: laparoscopic vs robotic, procedures, hysteroscopy, conditions */
 .facts li .alt { display: block; }
